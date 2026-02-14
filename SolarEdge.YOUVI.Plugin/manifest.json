@@ -1,0 +1,6 @@
+{
+  "id": "11373b2e-eb4c-4dc7-84da-65798cf94c5a",
+  "version": "1.0.0",
+  "name": "SolarEdge",
+  "sourceDll": "SolarEdge.YOUVI.Plugin.dll" 
+}
